@@ -19,7 +19,7 @@ namespace RemoveAbandonedCars
         public static string InformationalVersion => Assembly.GetExecutingAssembly().GetCustomAttribute<AssemblyInformationalVersionAttribute>().InformationalVersion;
 
         public static ILog log = LogManager.GetLogger($"{nameof(RemoveAbandonedCars)}.{nameof(Mod)}").SetShowsErrorsInUI(false);
-        public static Setting m_Setting { get; private set; }
+        public static RemoveAbandonedCarsSetting m_Setting { get; private set; }
 
         public void OnLoad(UpdateSystem updateSystem)
         {
@@ -32,7 +32,7 @@ namespace RemoveAbandonedCars
 
             log.Info(Name + ' ' + Version + ' ' + InformationalVersion);
 
-            m_Setting = new Setting(this);
+            m_Setting = new RemoveAbandonedCarsSetting(this);
             m_Setting.RegisterInOptionsUI();
 
             // Load Localisations
@@ -44,7 +44,7 @@ namespace RemoveAbandonedCars
                 GameManager.instance.localizationManager.AddSource(key, localisation[key]);
             }
 
-            AssetDatabase.global.LoadSettings(nameof(RemoveAbandonedCars), m_Setting, new Setting(this));
+            AssetDatabase.global.LoadSettings(nameof(RemoveAbandonedCars), m_Setting, new RemoveAbandonedCarsSetting(this));
 
             // Register custom update systems for UI
             updateSystem.UpdateAt<DummyParkedVehiclesRemovalSystem>(SystemUpdatePhase.Modification3);

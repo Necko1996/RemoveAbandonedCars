@@ -8,7 +8,7 @@ namespace RemoveAbandonedCars.Settings
     [FileLocation("ModsSettings/RemoveAbandonedCars/RemoveAbandonedCars")]
     [SettingsUIGroupOrder(kButtonGroup0, kButtonGroup1, kButtonGroup2)]
     [SettingsUIShowGroupName(kButtonGroup0, kButtonGroup1, kButtonGroup2)]
-    public class Setting : ModSetting
+    public class RemoveAbandonedCarsSetting : ModSetting
     {
         public const string kSection = "Main";
 
@@ -37,7 +37,7 @@ namespace RemoveAbandonedCars.Settings
         [SettingsUIHidden]
         private float SlotIntervalDivisor { get; set; }  = 1.0f;
 
-        public Setting(IMod mod) : base(mod)
+        public RemoveAbandonedCarsSetting(IMod mod) : base(mod)
         {
 
         }

@@ -58,7 +58,7 @@ Support provided to on [Cities: Skylines Modding > Remove Abandoned Cars](https:
 	<!--Link to the forum post where the mod can be discussed-->
 	<ForumLink Value="https://forum.paradoxplaza.com/forum/threads/remove-abandoned-cars.1935461/" />
 	<!--Version of the mod-->
-	<ModVersion Value="1.1.3" />
+	<ModVersion Value="1.1.4" />
 	<!--Recommended version of the base game to use the mod-->
 	<GameVersion Value="1.7.*" />
 	<!--Dependency for the mod, can be set multiple times-->
@@ -68,9 +68,9 @@ Support provided to on [Cities: Skylines Modding > Remove Abandoned Cars](https:
 
 	<!--Change log for new version. Single line or multi line. Supports minimal markdown subset-->
 	<ChangeLog>
-## v1.1.3
+## v1.1.4
 
-- Recompile for v1.7.*
+- Fixed issue with mod settings (Mitigating vanilla issue with mod settings, upon changing any setting, it now saves instantly to mod settings file)
 
 	</ChangeLog>
 	<!--External link, can be set multiple times. supported types are "discord", "github", "youtube", "twitch", "x", "paypal", "patreon", "buymeacoffee", "kofi", "crowdin", "gitlab", "gofundme"-->
